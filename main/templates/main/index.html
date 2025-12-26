@@ -1,0 +1,17 @@
+{% extends "main/layout.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Home Page" %}{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>{% trans "Home Page" %}</h1>
+    <p>{% trans "Welcome to our website! Here you can find the latest news and updates." %}</p>
+    <a href="/en/">{% trans "English" %}</a> |
+    <a href="/ru/">{% trans "Русский" %}</a>
+
+</div>
+
+<hr>
+{% endblock %}
+

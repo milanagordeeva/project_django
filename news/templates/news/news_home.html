@@ -1,0 +1,17 @@
+{% extends "main/layout.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "News on the site" %}{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>{% trans "News on the site" %}</h1>
+    {% for el in news %}
+        <div class="alert-warning">
+            <h3>{{ el.title }}</h3>
+            <p>{{ el.anons }}</p>
+            <a href="{% url 'news-detail' el.id %}" class="btn btn-warning">{% trans "Read more" %}</a>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}
